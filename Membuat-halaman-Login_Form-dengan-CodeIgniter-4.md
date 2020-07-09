@@ -17,9 +17,9 @@ Langkah-langkah membuat halaman loging_form :
 ![12](https://user-images.githubusercontent.com/62318770/87038193-41bd2900-c1a2-11ea-913f-2f8d0753de08.JPG)
 9. Masukkan template Stisla Master pada CodeIgniter bagian publik dan buat folder baru "template"
 ![13](https://user-images.githubusercontent.com/62318770/87038195-4255bf80-c1a2-11ea-9bb7-108369d432ac.JPG)
-10.Kemudian di views buat folder baru dengan nama templates, buat file baru dengan content.php, header.php, footer.php, wrapper.php, login.php, register.php 
+10. Kemudian di views buat folder baru dengan nama templates, buat file baru dengan content.php, header.php, footer.php, wrapper.php, login.php, register.php 
 ![14](https://user-images.githubusercontent.com/62318770/87038198-42ee5600-c1a2-11ea-8a26-af4fe9c72663.JPG)
-11.Kemudian buka public > template > pages  buka file auth-login Kemudian bagi script nya menjadi 3 bagian.yang pertama untuk header, kedua login.php, dan yang terakhir untuk footer kemudian save
+11. Kemudian buka public > template > pages  buka file auth-login Kemudian bagi script nya menjadi 3 bagian.yang pertama untuk header, kedua login.php, dan yang terakhir untuk footer kemudian save
 ![15](https://user-images.githubusercontent.com/62318770/87038201-42ee5600-c1a2-11ea-9cb8-4da75918c597.JPG)
 ![16](https://user-images.githubusercontent.com/62318770/87038204-441f8300-c1a2-11ea-9801-09aa9d9552b0.JPG)
 ![17](https://user-images.githubusercontent.com/62318770/87038207-44b81980-c1a2-11ea-8ebb-183f214ae2c4.JPG)
