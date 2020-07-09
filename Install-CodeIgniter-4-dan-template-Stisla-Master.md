@@ -6,3 +6,4 @@ Kunjungi https://codeigniter.com/
 Langkah-langkah download template Stisla Master : 
 Kunjungi https://github.com/stisla/stisla.git
 ![3](https://user-images.githubusercontent.com/62318770/87024806-71623600-c18e-11ea-9840-4f57da36ebb8.JPG)
+![4](https://user-images.githubusercontent.com/62318770/87025035-b6866800-c18e-11ea-926f-dff058ee379b.JPG)
